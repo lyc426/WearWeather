@@ -1,0 +1,4 @@
+-dontwarn org.openjsse.**
+-dontwarn org.conscrypt.**
+-dontwarn org.bouncycastle.**
+-dontwarn org.slf4j.**
